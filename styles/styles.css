@@ -2,6 +2,7 @@ body {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    height: 100vh;
 }
 
 header {
@@ -21,10 +22,20 @@ header {
     height: 100px;
 }
 
+footer {
+    display: flex;
+    justify-content: space-around;
+}
+
 .red {
     color: red;
+    height: 70%;
 }
 
 .yellow {
     color: yellow;
+}
+
+.aqua {
+    background: aqua;
 }
