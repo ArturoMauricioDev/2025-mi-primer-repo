@@ -21,10 +21,18 @@ header {
     height: 100px;
 }
 
+footer {
+    display: flex;
+    justify-content: flex-end;
+}
+
 .red {
     color: red;
 }
 
 .yellow {
     color: yellow;
+}
+.bg-aqua {
+    background: aqua;
 }
